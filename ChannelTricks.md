@@ -17,7 +17,7 @@ case <-timer.C:
 timer.Stop()
 ```
 
-[sample code](https://github.com/mkch/golang-tricks/blob/master/channel/SendWithTimeout/main.go)
+[sample code](https://github.com/mkch/golang-tricks/blob/master/example/channel/SendWithTimeout/main.go)
 
 #### Drop on backpressure
 
@@ -34,7 +34,7 @@ default:
 }
 ```
 
-[sample code](https://github.com/mkch/golang-tricks/blob/master/channel/OnBackpressureDrop/main.go)
+[sample code](https://github.com/mkch/golang-tricks/blob/master/examples/channel/OnBackpressureDrop/main.go)
 
 #### Keep latest on backpressure
 
@@ -53,4 +53,4 @@ default:
 ch <- value
 ```
 
-[sample code](https://github.com/mkch/golang-tricks/blob/master/channel/OnBackpressureLatest/main.go)
+[sample code](https://github.com/mkch/golang-tricks/blob/master/exmplle/channel/OnBackpressureLatest/main.go)
