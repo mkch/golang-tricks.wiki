@@ -53,4 +53,4 @@ default:
 ch <- value
 ```
 
-[sample code](https://github.com/mkch/golang-tricks/blob/master/exmplles/channel/OnBackpressureLatest/main.go)
+[sample code](https://github.com/mkch/golang-tricks/blob/master/exmples/channel/OnBackpressureLatest/main.go)
